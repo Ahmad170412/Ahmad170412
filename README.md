@@ -1,41 +1,55 @@
-# Hello there! (Star Wars fan here) 
-## Call me TeamLeader, and I have an interest in the following topics:
+<div align="center">
 
-* AI - creating and fine tuning Small Language Models (SLMs)
-* Cybersecurity - learning how the systems that power the modern internet work
-* Red teaming - offensive cybersecurity with an emphasis on social engineering
-* Coding - Python, my first, only, and preferred language
+```text
 
-#### Contact me: Raedalattar170412@proton.me
-#### Visit my Hugging Face account: https://huggingface.co/Ahmad170412
+                    ░░░░░░▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒
+                  ░░░░░░▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒
+                ▒▒░░░░░░▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒████
+                ▒▒░░░░░░▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒████
+                ▒▒░░░░░░▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒████
+                ████████████████████████████████████████
+        ░░████  ████████████████████████████████████████  ████░░
+        ██░░██  ▒▒░░░░██████████▒▒░░██▒▒██████████▒▒████  ██▒▒██
+        ██░░██  ▒▒░░░░██░░░░████▒▒░░██▒▒██░░░░████▒▒████  ██▒▒██
+        ██░░██  ▒▒░░░░██████████▒▒░░██▒▒██████████▒▒████  ██▒▒██
+        ██░░██  ▒▒░░░░░░▒▒▒▒▒▒▒▒▒▒░░██▒▒▒▒▒▒▒▒▒▒▒▒▒▒████  ██▒▒██
+        ██░░██  ▒▒░░░░░░▒▒▒▒▒▒▒▒▒▒░░██▒▒▒▒▒▒▒▒▒▒▒▒▒▒████  ██▒▒██
+        ██░░██  ▒▒░░░░░░▒▒▒▒▒▒▒▒▒▒░░██▒▒▒▒▒▒▒▒▒▒▒▒▒▒████  ██▒▒██
+        ██░░██  ▒▒░░░░░░▒▒▒▒▒▒▒▒▒▒░░██▒▒▒▒▒▒▒▒▒▒▒▒▒▒████  ██▒▒██
+        ██░░██  ▒▒░░░░░░▒▒▒▒▒▒▒▒▒▒░░██▒▒▒▒▒▒▒▒▒▒▒▒▒▒████  ██▒▒██
+        ██░░██  ▒▒░░░░░░▒▒▒▒▒▒▒▒▒▒░░██▒▒▒▒▒▒▒▒▒▒▒▒▒▒████  ██▒▒██
+        ██░░██  ▒▒░░░░░░▒▒▒▒▒▒▒▒░░░░░░░░▒▒▒▒▒▒▒▒▒▒▒▒████  ██▒▒██
+        ██░░██  ▒▒░░░░░░▒▒▒▒▒▒▒▒████████▒▒▒▒▒▒▒▒▒▒▒▒████  ██▒▒██
+        ██░░██  ▒▒░░░░░░▒▒▒▒▒▒▒▒████████▒▒▒▒▒▒▒▒▒▒▒▒████  ██▒▒██
+        ██████  ▒▒░░░░░░▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒████  ██████
+                ▒▒░░░░░░▒▒▒▒▒▒████████████▒▒▒▒▒▒▒▒▒▒████
+                    ░░░░░░▒▒▒▒▒▒░░░░░░░░▒▒▒▒▒▒▒▒████
+                    ░░░░░░▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒████
+                        ░░░░░░░░░░░░░░░░░░░░░░░░
+                          ████████████████████
+```
 
----
-### Here are a few tech opinions I stand by:
+<br>
 
-> 🔥 **Small Language Models** like Qwen 2.5 3B or Llama 3.2 3B are the *future* of AI. 
-> I believe that the industry will shift toward smaller, more efficient models that specialise 
-> in certain topics rather than big, multi-trillion parameter models that function as 
-> *"Jacks of all trades, masters at none."*
+# A H M A D
 
-> 🔥The **next frontier** of Red Teaming and hacking lies in *social engineering*.
-> I say this because as AI gets better at finding zero days, defenders will 
-> be able to patch vulnerabilities faster than attackers can exploit them—**rather
-> than the opposite**. Hence, attackers will turn towards the weakest link in a system
-> that cannot be patched: the *human mind*. Tricking a help desk into resetting a 
-> password will always be *significantly cheaper* than spending months on exploit development.
+`TEAMLEADER █`
 
-> 🔥**Using AI** to code is *completely acceptable* under certain conditions. I believe AI is an excellent
-> force multiplier when it comes to coding but can only be used under these conditions:
-> 
-> * You only use the AI to write syntax, and you manually design **how** the system works, shifting from an engineer to architect
-> * You are aware that AI generated code tends to be *insecure* if not explicitly told to use specific secure methods
-> * You always review, test, security check the AI generated code yourself
-> 
-> **TL;DR:** Use AI as a regular engineer, while you graduate to an architect and tester.
+**SLM** &nbsp; / &nbsp; **RED TEAM** &nbsp; / &nbsp; **PYTHON**
 
-### When I'm not coding:
+[MAIL ↗](mailto:Raedalattar170412@proton.me) &nbsp; · &nbsp; [HF ↗](https://huggingface.co/Ahmad170412) &nbsp; · &nbsp; [REPOS ↗](https://github.com/Ahmad170412?tab=repositories)
 
-- Reading 
-- Rewatching Star Wars for the 47th time (Prequels > OT, fight me)
-- Watching videos about AI and social engineering
-- Tinkering with LoRA & QLoRA adapters
+<br>
+
+<sub>170412 · prequels &gt; OT</sub>
+
+</div>
+
+<details>
+<summary>field notes</summary>
+
+> Small models over giant generalists.
+> The human is the unpatchable vulnerability.
+> Use AI for syntax; be the architect.
+
+</details>
